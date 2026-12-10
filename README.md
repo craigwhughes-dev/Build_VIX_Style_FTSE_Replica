@@ -1,8 +1,14 @@
-# Build_IVI_VFTSE_Replica
+# Build_VIX_Style_FTSE_Replica
 
-Attempt to build a free copy of IVI (formerly VFTSE) (the FTSE Vix Equivalent fear index), using the
-same Cboe VIX methodology Cboe/ICE use, applied to real FTSE 100 Index Option (ESX) chains pulled
-live from Interactive Brokers.
+A Cboe VIX-style volatility index applied to the FTSE 100, using real FTSE 100 Index Option (ESX)
+chains pulled live from Interactive Brokers.
+
+This is **not** a replica of FTSE Russell's actual published "FTSE 100 IVI" (formerly VFTSE) index —
+that index uses a different, officially documented methodology (exact log-based correction term,
+unequal-interval Simpson's-rule integration, real OIS risk-free rates, no zero-bid wing truncation).
+Forked from the original [Build_IVI_VFTSE_Replica](https://github.com/craigwhughes-dev/Build_IVI_VFTSE_Replica)
+repo at the point that difference was discovered, to preserve this Cboe-style version while that repo
+is rewritten to match the real IVI spec instead.
 
 ## What's here
 
